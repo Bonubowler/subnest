@@ -465,7 +465,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
         <!-- SIGNUP -->
         <div id="view-signup">
           <h2>Create your account</h2>
-          <p class="sub">Hosts and seat buyers both start here. Your account activates after SubNest confirms your details on WhatsApp — usually within a day.</p>
+          <p class="sub">Hosts and seat buyers both start here. Registration is confirmed manually by SubNest on WhatsApp — usually within a day.</p>
           <form class="auth-form" id="signup-form" novalidate>
             <div class="field"><label for="s-name">Full name</label><input id="s-name" autocomplete="name" placeholder="e.g. Aarav Sharma" required></div>
             <div class="field"><label for="s-email">Email <small>(your Gmail)</small></label><input id="s-email" type="email" autocomplete="email" placeholder="you@gmail.com" required></div>
@@ -478,13 +478,13 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
                 <label><input type="radio" name="s-role" value="buyer" aria-label="Buy a seat"><b>Buy a seat</b><span>Join a family plan · ₹99/mo</span></label>
               </div>
             </fieldset>
-            <p class="auth-note"><b>Activation:</b> submitting creates your account request. It becomes active only after SubNest confirms you on WhatsApp. Your password is never sent in the confirmation message — keep it safe for when login opens.</p>
+            <p class="auth-note"><b>How it works:</b> submitting prepares a WhatsApp message — no account is created on this page. Send it to SubNest and your registration is confirmed manually on WhatsApp. Your password is never sent in the message — keep it safe for when login opens.</p>
             <p class="auth-msg" id="signup-msg" role="status" aria-live="polite"></p>
             <button class="btn btn-red" type="submit" style="width:100%">Sign up</button>
             <div class="auth-links"><span style="color:var(--muted)">Already have an account?</span><button type="button" data-auth-tab="login">Log in</button></div>
           </form>
           <div class="auth-success" id="signup-success">
-            <h3>Account request ready</h3>
+            <h3>Registration message ready</h3>
             <p id="signup-success-text"></p>
             <div class="row-btns">
               <a class="btn btn-red" id="signup-wa" href="#" target="_blank" rel="noopener">Confirm on WhatsApp</a>
@@ -496,7 +496,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
         <!-- LOGIN -->
         <div id="view-login" hidden>
           <h2>Welcome back</h2>
-          <p class="sub">Log in with the email and password you signed up with. Accounts work after SubNest confirmation — if yours is still pending, finish confirmation on WhatsApp first.</p>
+          <p class="sub">Log in with the email and password you signed up with. Registration is confirmed manually on WhatsApp — if yours is still pending, finish that first.</p>
           <form class="auth-form" id="login-form" novalidate>
             <div class="field"><label for="l-email">Email</label><input id="l-email" type="email" autocomplete="email" placeholder="you@gmail.com" required></div>
             <div class="field"><label for="l-pass">Password</label><input id="l-pass" type="password" autocomplete="current-password" placeholder="Your password" required></div>
@@ -512,7 +512,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
         <!-- FORGOT -->
         <div id="view-forgot" hidden>
           <h2>Reset your password</h2>
-          <p class="sub">Enter your account email. Because accounts activate after SubNest confirmation, password resets are also verified on WhatsApp before a new password is set.</p>
+          <p class="sub">Enter the email you signed up with. Password resets are handled manually — SubNest will verify you on WhatsApp before a new password is set.</p>
           <form class="auth-form" id="forgot-form" novalidate>
             <div class="field"><label for="fp-email">Email</label><input id="fp-email" type="email" autocomplete="email" placeholder="you@gmail.com" required></div>
             <p class="auth-msg" id="forgot-msg" role="status" aria-live="polite"></p>
@@ -746,11 +746,11 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
     signupMessage = ["Hi SubNest! I just signed up on the website.",
       "Name: " + name, "Email: " + email, "WhatsApp: " + phone,
       "I want to: " + roleText,
-      "Please confirm my account so it activates."].join("\n");
+      "Please confirm my registration."].join("\n");
     msg.textContent = "";
     $("#signup-success-text").textContent =
-      "Thanks, " + name.split(" ")[0] + ". Send the confirmation message on WhatsApp and SubNest will activate your " +
-      (role === "host" ? "host" : "buyer") + " account. Your password stays with you — it is not in the message.";
+      "Thanks, " + name.split(" ")[0] + ". Send this message on WhatsApp and SubNest will confirm your " +
+      (role === "host" ? "host" : "buyer") + " registration manually. Your password stays with you — it is not in the message.";
     $("#signup-wa").href = waLink(signupMessage);
     $("#signup-success").classList.add("show");
     $("#signup-success").scrollIntoView({behavior:"smooth", block:"nearest"});
@@ -771,7 +771,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
     if(!email || !pass){ msg.style.color = "var(--red)"; msg.textContent = "Enter your email and password."; return; }
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ msg.style.color = "var(--red)"; msg.textContent = "That email doesn't look complete — please check it."; return; }
     msg.style.color = "var(--amber)";
-    msg.textContent = "Login opens once SubNest confirms your account. If you haven't confirmed yet, send your signup message on WhatsApp first — then your email and password will work here.";
+    msg.textContent = "Login isn't open yet — registration is confirmed manually on WhatsApp for now. If you haven't sent your signup message yet, do that first and SubNest will confirm your registration there.";
   });
 
   $("#forgot-form").addEventListener("submit", function(e){
