@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="SubNest — host your YouTube Premium Family plan and earn ₹349/month, or buy a family seat for ₹99/month. No screen share — just an autopay screenshot and Google payment receipt. No password, ever.">
+<meta name="description" content="SubNest — host your YouTube Premium Family plan and earn ₹349/month, or buy a family seat for ₹99/month.">
 <link rel="icon" href="data:,">
 <title>SubNest — Host a family plan. Or buy a seat.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -146,10 +146,6 @@ section{padding:52px 0}
 @media (prefers-color-scheme: dark){ .step .num{background:#eef2fb;color:#0c1322} }
 .step h3{font-size:1.12rem;margin-bottom:7px}
 .step p{color:var(--muted);font-size:.95rem}
-.no-password{margin-top:18px;background:var(--green-bg);border-radius:var(--radius);padding:22px 26px;display:flex;gap:16px;align-items:flex-start}
-.no-password svg{width:28px;height:28px;color:var(--green);flex:none;margin-top:2px}
-.no-password h3{font-size:1.15rem;margin-bottom:4px}
-.no-password p{color:var(--muted)}
 
 /* Payout */
 .payout{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -279,7 +275,6 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
           <a class="btn btn-ghost" href="#join" data-join="india">Buy a seat · ₹99/mo</a>
         </div>
         <div class="trust-row">
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>No password or OTP, ever</span>
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>You keep full control</span>
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>Monthly UPI payout</span>
         </div>
@@ -323,8 +318,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
           <div class="price-line"><span class="amt">₹349</span><span class="per">/ month paid to you</span></div>
           <p style="color:var(--muted)">₹250 paid monthly plus a ₹99/month reliability bonus for all 5 members. Your ₹299 plan is fully covered — you watch Premium free and still come out ₹50 ahead every month.</p>
           <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>No screen share — just send your autopay screenshot + Google payment receipt</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>We never ask for your password or OTP</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>Just send your autopay screenshot + Google payment receipt for verification</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>SubNest brings the members — you just send invites</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>₹500 bonus after 12 uninterrupted months</li>
           </ul>
@@ -383,21 +377,14 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
     <div class="wrap">
       <div class="sec-head">
         <p class="kicker">Simple verification</p>
-        <h2>No screen share. Just two screenshots.</h2>
-        <p>You stay in control of your Google account at every step. Send an autopay screenshot and your Google payment receipt — SubNest verifies both first, and only then approves you as a family host. No screen share, no password or OTP.</p>
+        <h2>Just two screenshots.</h2>
+        <p>You stay in control of your Google account at every step. Send an autopay screenshot and your Google payment receipt — SubNest verifies both first, and only then approves you as a family host.</p>
       </div>
       <div class="steps">
         <div class="step"><div class="num">1</div><h3>Register</h3><p>Tell us your name, city, UPI ID and current plan details using the form below. Takes two minutes.</p></div>
-        <div class="step"><div class="num">2</div><h3>We verify, then approve</h3><p>No screen share, no video call, no password or OTP. Send a screenshot showing autopay is ON for your family plan, plus your Google payment receipt. SubNest verifies both first — only after that are you approved as a family host.</p></div>
+        <div class="step"><div class="num">2</div><h3>We verify, then approve</h3><p>Send a screenshot showing autopay is ON for your family plan, plus your Google payment receipt. SubNest verifies both first — only after that are you approved as a family host.</p></div>
         <div class="step"><div class="num">3</div><h3>Send invites</h3><p>Once approved as a family host, we send you member emails one by one. You send each family invitation from your own account and confirm activation.</p></div>
         <div class="step"><div class="num">4</div><h3>Get paid monthly</h3><p>For a full family, ₹250 lands in your UPI every month, plus a ₹99/month reliability bonus released every quarter.</p></div>
-      </div>
-      <div class="no-password">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-        <div>
-          <h3>No password. No OTP. No exceptions.</h3>
-          <p>Anyone asking for your Google password is not SubNest. Your account, your payment method and your family group stay under your control — you can see every member and remove anyone, anytime.</p>
-        </div>
       </div>
     </div>
   </section>
@@ -549,10 +536,9 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
         <h2>Before you join</h2>
       </div>
       <div class="faq">
-        <details><summary>Do I have to share my Google password?</summary><p>Never — and no screen share either. Hosts just send two things on WhatsApp: a screenshot showing autopay is ON, and their Google payment receipt. SubNest only records your manager email, renewal date, seat count and which members were invited. If anyone asks for your password or OTP, it isn't us.</p></details>
         <details><summary>Who are the members in my family?</summary><p>SubNest customers in India who bought a seat at ₹99/month. You see every member's email in your family group and can remove anyone at any time, though removing members early ends the related payout and bonus.</p></details>
         <details><summary>How and when do hosts get paid?</summary><p>A full family earns ₹349/month: ₹250 paid monthly to your UPI in arrears for active seat-days (₹50 per member), plus a ₹99/month reliability bonus released quarterly. Fewer active seats earn proportionally less, and there's ₹500 extra after 12 uninterrupted months.</p></details>
-        <details><summary>What do I need to host?</summary><p>An active YouTube Premium Family plan in India (₹299/month) with autopay ON, at least one empty seat, and a UPI ID. To verify, you just send an autopay screenshot and your Google payment receipt — no screen share needed. SubNest verifies both first, and only then approves you as a family host and starts sending member emails. You're committing to keep the plan running for the members' term — up to 12 months — and to send invitations within about 12 hours when we assign a member.</p></details>
+        <details><summary>What do I need to host?</summary><p>An active YouTube Premium Family plan in India (₹299/month) with autopay ON, at least one empty seat, and a UPI ID. To verify, you just send an autopay screenshot and your Google payment receipt. SubNest verifies both first, and only then approves you as a family host and starts sending member emails. You're committing to keep the plan running for the members' term — up to 12 months — and to send invitations within about 12 hours when we assign a member.</p></details>
         <details><summary>I'm buying a seat. When do I pay?</summary><p>Only after your seat is confirmed. Send the request form above, we match you to a family and confirm on WhatsApp, then you pay by UPI (₹99/month or ₹1,188/year).</p></details>
         <details><summary>What if my seat stops working?</summary><p>Tell us on WhatsApp. We move you to another family where possible, or refund the unused part of your term. Note that Google limits how often an account can switch family groups, so a replacement can sometimes take time — the refund option always remains.</p></details>
         <details><summary>Is this allowed by YouTube?</summary><p>Honestly: YouTube's family plan is meant for people living at the same residential address, and Google runs household checks that can pause a member's access. That risk exists with any shared family seat, including ours. We keep backup families and a refund reserve for exactly this reason, but we won't promise it can never happen.</p></details>
@@ -669,7 +655,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
       if(val("#f-city")) lines.push("City: " + val("#f-city"));
       lines.push("Current plan: " + val("#f-plan"));
       lines.push("Empty seats I can offer: " + val("#f-seats"));
-      lines.push("Verification: I will send my autopay screenshot + Google payment receipt (no screen share).");
+      lines.push("Verification: I will send my autopay screenshot + Google payment receipt.");
       if(val("#f-upi")) lines.push("UPI ID: " + val("#f-upi"));
     } else if(mode === "india"){
       lines.push("Hi SubNest! I want to BUY a YouTube Premium family seat.");
