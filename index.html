@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="SubNest — host your YouTube Premium Family plan and earn ₹349/month, or buy a family seat in India for ₹99/month and internationally for $2.99/month. No screen share — just an autopay screenshot and Google payment receipt. No password, ever.">
+<meta name="description" content="SubNest — host your YouTube Premium Family plan and earn ₹349/month, or buy a family seat for ₹99/month. No screen share — just an autopay screenshot and Google payment receipt. No password, ever.">
 <link rel="icon" href="data:,">
 <title>SubNest — Host a family plan. Or buy a seat.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -119,9 +119,6 @@ section{padding:52px 0}
 .path li{display:flex;gap:10px;align-items:flex-start}
 .path li svg{width:18px;height:18px;flex:none;color:var(--green);margin-top:3px}
 .path .btn{margin-top:auto;width:100%}
-.region-toggle{display:flex;background:var(--surface2);border-radius:14px;padding:4px;gap:4px}
-.region-toggle button{flex:1;min-height:44px;border:0;border-radius:11px;background:transparent;font-weight:700;color:var(--muted);padding:8px}
-.region-toggle button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 2px 8px rgba(12,19,34,.12)}
 
 /* Calculator */
 .calc{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
@@ -316,7 +313,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
       <div class="sec-head">
         <p class="kicker">Two ways in</p>
         <h2>Host a family, or join one</h2>
-        <p>Indian hosts run the families. Members from India and around the world take the seats. Pick your side — setup takes about 10 minutes either way.</p>
+        <p>Indian hosts run the families, and members in India take the seats. Pick your side — setup takes about 10 minutes either way.</p>
       </div>
 
       <div class="paths">
@@ -337,10 +334,6 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
         <article class="path" id="buy">
           <span class="tag">For members</span>
           <h3>Buy a family seat</h3>
-          <div class="region-toggle" role="group" aria-label="Choose your region">
-            <button type="button" id="region-india" aria-pressed="true">India · ₹99</button>
-            <button type="button" id="region-intl" aria-pressed="false">International · $2.99</button>
-          </div>
           <div class="price-line">
             <span class="amt" id="seat-amt">₹99</span><span class="per" id="seat-per">/ month</span>
             <span class="was" id="seat-was">₹149 individual</span>
@@ -433,8 +426,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
         <p class="sub">Pick your side and fill this in. You'll get a ready-to-send message that opens straight in SubNest's WhatsApp chat — <a href="https://wa.me/919699548027" target="_blank" rel="noopener">+91 96995 48027</a> — just press send. No payment is taken on this page.</p>
         <div class="join-tabs" role="group" aria-label="I want to">
           <button type="button" data-mode="host" aria-pressed="true">Host &amp; earn ₹349/mo</button>
-          <button type="button" data-mode="india" aria-pressed="false">Buy a seat · India ₹99/mo</button>
-          <button type="button" data-mode="intl" aria-pressed="false">Buy a seat · International $2.99/mo</button>
+          <button type="button" data-mode="india" aria-pressed="false">Buy a seat · ₹99/mo</button>
         </div>
 
         <form id="join-form" novalidate>
@@ -456,9 +448,6 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
 
             <div class="field" data-only="india" hidden><label for="f-india-plan">Plan</label>
               <select id="f-india-plan"><option>Monthly — ₹99/month</option><option>Yearly — ₹1,188/year</option></select></div>
-            <div class="field" data-only="intl" hidden><label for="f-country">Your country</label><input id="f-country" placeholder="e.g. United States"></div>
-            <div class="field" data-only="intl" hidden><label for="f-intl-plan">Plan</label>
-              <select id="f-intl-plan"><option>Monthly — $2.99/month</option><option>Yearly — $24.99/year</option></select></div>
 
             <div class="field full"><label for="f-note">Anything we should know? <small>(optional)</small></label>
               <textarea id="f-note" placeholder="Renewal date, questions… (hosts: you'll send your autopay screenshot + Google payment receipt on WhatsApp)"></textarea></div>
@@ -499,14 +488,9 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
               <legend style="font-weight:700;font-size:.92rem;margin-bottom:8px">I want to</legend>
               <div class="role-grid">
                 <label><input type="radio" name="s-role" value="host" checked aria-label="Host and earn"><b>Host &amp; earn</b><span>Offer my family plan · ₹349/mo</span></label>
-                <label><input type="radio" name="s-role" value="buyer" aria-label="Buy a seat"><b>Buy a seat</b><span>Join a family plan</span></label>
+                <label><input type="radio" name="s-role" value="buyer" aria-label="Buy a seat"><b>Buy a seat</b><span>Join a family plan · ₹99/mo</span></label>
               </div>
             </fieldset>
-            <div class="field" id="s-region-wrap" hidden><label for="s-region">Buyer region</label>
-              <select id="s-region">
-                <option value="India">India — ₹99/month</option>
-                <option value="International">International — $2.99/month or $24.99/year</option>
-              </select></div>
             <p class="auth-note"><b>Activation:</b> submitting creates your account request. It becomes active only after SubNest confirms you on WhatsApp. Your password is never sent in the confirmation message — keep it safe for when login opens.</p>
             <p class="auth-msg" id="signup-msg" role="status" aria-live="polite"></p>
             <button class="btn btn-red" type="submit" style="width:100%">Sign up</button>
@@ -566,10 +550,10 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
       </div>
       <div class="faq">
         <details><summary>Do I have to share my Google password?</summary><p>Never — and no screen share either. Hosts just send two things on WhatsApp: a screenshot showing autopay is ON, and their Google payment receipt. SubNest only records your manager email, renewal date, seat count and which members were invited. If anyone asks for your password or OTP, it isn't us.</p></details>
-        <details><summary>Who are the members in my family?</summary><p>SubNest customers who bought a seat — from India at ₹99/month and internationally at $2.99/month. You see every member's email in your family group and can remove anyone at any time, though removing members early ends the related payout and bonus.</p></details>
+        <details><summary>Who are the members in my family?</summary><p>SubNest customers in India who bought a seat at ₹99/month. You see every member's email in your family group and can remove anyone at any time, though removing members early ends the related payout and bonus.</p></details>
         <details><summary>How and when do hosts get paid?</summary><p>A full family earns ₹349/month: ₹250 paid monthly to your UPI in arrears for active seat-days (₹50 per member), plus a ₹99/month reliability bonus released quarterly. Fewer active seats earn proportionally less, and there's ₹500 extra after 12 uninterrupted months.</p></details>
         <details><summary>What do I need to host?</summary><p>An active YouTube Premium Family plan in India (₹299/month) with autopay ON, at least one empty seat, and a UPI ID. To verify, you just send an autopay screenshot and your Google payment receipt — no screen share needed. SubNest verifies both first, and only then approves you as a family host and starts sending member emails. You're committing to keep the plan running for the members' term — up to 12 months — and to send invitations within about 12 hours when we assign a member.</p></details>
-        <details><summary>I'm buying a seat. When do I pay?</summary><p>Only after your seat is confirmed. Send the request form above, we match you to a family and confirm on WhatsApp, then you pay — UPI in India (₹99/month or ₹1,188/year), and payment details for international buyers ($2.99/month or $24.99/year) are shared at confirmation.</p></details>
+        <details><summary>I'm buying a seat. When do I pay?</summary><p>Only after your seat is confirmed. Send the request form above, we match you to a family and confirm on WhatsApp, then you pay by UPI (₹99/month or ₹1,188/year).</p></details>
         <details><summary>What if my seat stops working?</summary><p>Tell us on WhatsApp. We move you to another family where possible, or refund the unused part of your term. Note that Google limits how often an account can switch family groups, so a replacement can sometimes take time — the refund option always remains.</p></details>
         <details><summary>Is this allowed by YouTube?</summary><p>Honestly: YouTube's family plan is meant for people living at the same residential address, and Google runs household checks that can pause a member's access. That risk exists with any shared family seat, including ours. We keep backup families and a refund reserve for exactly this reason, but we won't promise it can never happen.</p></details>
       </div>
@@ -586,7 +570,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
         Sub<span>Nest</span>
       </a>
       <p style="margin-bottom:8px"><strong>WhatsApp:</strong> <a href="https://wa.me/919699548027" target="_blank" rel="noopener" style="font-weight:700">+91 96995 48027</a></p>
-      <p>SubNest connects Indian family-plan hosts with members in India and worldwide. SubNest is an independent service and is not affiliated with, endorsed by, or sponsored by Google or YouTube. YouTube and YouTube Premium are trademarks of Google LLC.</p>
+      <p>SubNest connects Indian family-plan hosts with members in India. SubNest is an independent service and is not affiliated with, endorsed by, or sponsored by Google or YouTube. YouTube and YouTube Premium are trademarks of Google LLC.</p>
     </div>
     <nav class="foot-links" aria-label="Footer">
       <a href="#host">Host &amp; earn</a>
@@ -612,25 +596,6 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
   var WHATSAPP_NUMBER = "919699548027"; /* SubNest WhatsApp: +91 96995 48027 */
   function waLink(text){ return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text); }
   var $$ = function(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
-
-  /* ---- Region toggle on the buy card ---- */
-  var seatData = {
-    india: { amt:"₹99", per:"/ month", was:"₹149 individual",
-      desc:"Full YouTube Premium on your own Google account — ad-free videos, background play, downloads and YouTube Music. ₹1,188 if you pay for the year." },
-    intl: { amt:"$2.99", per:"/ month", was:"or $24.99 / year",
-      desc:"Full YouTube Premium on your own Google account — ad-free videos, background play, downloads and YouTube Music. Yearly works out to about $2.08/month." }
-  };
-  function setRegion(r){
-    $("#region-india").setAttribute("aria-pressed", r==="india" ? "true" : "false");
-    $("#region-intl").setAttribute("aria-pressed", r==="intl" ? "true" : "false");
-    $("#seat-amt").textContent = seatData[r].amt;
-    $("#seat-per").textContent = seatData[r].per;
-    $("#seat-was").textContent = seatData[r].was;
-    $("#seat-desc").textContent = seatData[r].desc;
-    $("#buy-cta").setAttribute("data-join", r);
-  }
-  $("#region-india").addEventListener("click", function(){ setRegion("india"); });
-  $("#region-intl").addEventListener("click", function(){ setRegion("intl"); });
 
   /* ---- Host calculator ---- */
   function inr(n){ return "₹" + n.toLocaleString("en-IN"); }
@@ -707,18 +672,11 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
       lines.push("Verification: I will send my autopay screenshot + Google payment receipt (no screen share).");
       if(val("#f-upi")) lines.push("UPI ID: " + val("#f-upi"));
     } else if(mode === "india"){
-      lines.push("Hi SubNest! I want to BUY a YouTube Premium family seat (India).");
+      lines.push("Hi SubNest! I want to BUY a YouTube Premium family seat.");
       lines.push("Name: " + name);
       lines.push("WhatsApp: " + phone);
       lines.push("Gmail for the seat: " + email);
       lines.push("Plan: " + val("#f-india-plan"));
-    } else {
-      lines.push("Hi SubNest! I want to BUY a YouTube Premium family seat (International).");
-      lines.push("Name: " + name);
-      lines.push("WhatsApp: " + phone);
-      lines.push("Gmail for the seat: " + email);
-      if(val("#f-country")) lines.push("Country: " + val("#f-country"));
-      lines.push("Plan: " + val("#f-intl-plan"));
     }
     if(val("#f-note")) lines.push("Note: " + val("#f-note"));
     lastMessage = lines.join("\n");
@@ -786,14 +744,6 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
     showAuth(location.hash.slice(1));
   }
 
-  /* Role choice reveals buyer region */
-  function syncRole(){
-    var role = document.querySelector('input[name="s-role"]:checked').value;
-    $("#s-region-wrap").hidden = role !== "buyer";
-  }
-  $$('input[name="s-role"]').forEach(function(r){ r.addEventListener("change", syncRole); });
-  syncRole();
-
   var signupMessage = "";
   $("#signup-form").addEventListener("submit", function(e){
     e.preventDefault();
@@ -806,7 +756,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-
     var role = document.querySelector('input[name="s-role"]:checked').value;
     var roleText = role === "host"
       ? "Host — offer my family plan (₹349/month)"
-      : "Seat buyer — " + val("#s-region") + (val("#s-region")==="India" ? " (₹99/month)" : " ($2.99/month or $24.99/year)");
+      : "Seat buyer (₹99/month)";
     signupMessage = ["Hi SubNest! I just signed up on the website.",
       "Name: " + name, "Email: " + email, "WhatsApp: " + phone,
       "I want to: " + roleText,
